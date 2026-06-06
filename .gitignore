@@ -1,0 +1,56 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+.venv/
+env/
+*.egg-info/
+.eggs/
+dist/
+build/
+
+# Dados locais e scans (não versionar)
+data/*
+!data/.gitkeep
+data/*.db
+data/*.db-journal
+data/*.db-wal
+data/*.db-shm
+scans/*
+!scans/.gitkeep
+
+# Logs e artefatos
+*.log
+logs/
+*.zip
+*.jsonl
+
+# Ambiente e segredos
+.env
+.env.local
+*.pem
+*.key
+credentials.json
+
+# IDE / OS
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# Cursor
+.cursor/
+
+# Testes / cobertura
+.pytest_cache/
+.coverage
+htmlcov/
+
+# BloodHound / Certipy output local
+**/bloodhound/*.zip
+**/certipy/*.json
